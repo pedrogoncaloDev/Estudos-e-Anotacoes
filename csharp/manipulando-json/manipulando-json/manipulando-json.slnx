@@ -1,6 +1,0 @@
-<Solution>
-  <Folder Name="/Itens de Solução/">
-    <File Path="pedidos.json" />
-  </Folder>
-  <Project Path="manipulando-json/manipulando-json.csproj" />
-</Solution>
