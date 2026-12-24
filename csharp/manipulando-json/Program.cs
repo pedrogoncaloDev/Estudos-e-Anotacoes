@@ -1,21 +1,32 @@
 ﻿using System.Text.Json;
 using System.Text.Json.Serialization;
 
-// A2.Leia o arquivo e desserialize. Se alguma propriedade vier vazia, investigue o motivo (pista: maiúsculas / minúsculas e JsonSerializerOptions).
+// A2.Leia o arquivo e desserialize. Se alguma propriedade vier vazia,
+// investigue o motivo (pista: maiúsculas / minúsculas e JsonSerializerOptions).
 string caminho = Path.Combine(AppContext.BaseDirectory, "pedidos.json");
 string texto_json = File.ReadAllText(caminho);
 
+// A3. Faça o status virar um enum mesmo estando em minúsculas no JSON
+// (pista: JsonStringEnumConverter; veja a seção 7 da DOCUMENTACAO.md).
 var opcoes = new JsonSerializerOptions {
     PropertyNameCaseInsensitive = true,
     Converters = { new JsonStringEnumConverter() }
 };
-Relatorio? relatorio = JsonSerializer.Deserialize<Relatorio>(texto_json, opcoes);
 
-Console.WriteLine(relatorio?.Loja);
-Console.WriteLine(relatorio?.GeradoEm);
-Console.WriteLine(relatorio?.Pedidos);
-Console.ReadLine();
-
+try
+{
+    Relatorio? relatorio = JsonSerializer.Deserialize<Relatorio>(texto_json, opcoes);
+    Console.WriteLine("Loja: " + relatorio?.Loja);
+    Console.WriteLine("Gerado em: " + relatorio?.GeradoEm);
+    Console.WriteLine("Pedidos: " + JsonSerializer.Serialize(relatorio?.Pedidos));
+    Console.ReadLine();
+}
+catch (JsonException error)
+{
+    Console.WriteLine("Erro: " + error);
+    Console.ReadLine();
+    return;
+}
 
 /*
 Coloquei as definições após pq nesse tipo de arquivo o C# exige 
