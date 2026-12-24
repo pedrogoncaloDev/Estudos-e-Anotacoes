@@ -5,9 +5,15 @@ using System.Text.Json.Serialization;
 string caminho = Path.Combine(AppContext.BaseDirectory, "pedidos.json");
 string texto_json = File.ReadAllText(caminho);
 
-var opcoes = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
-Relatorio relatorio = JsonSerializer.Deserialize<Relatorio>(texto_json, opcoes);
+var opcoes = new JsonSerializerOptions {
+    PropertyNameCaseInsensitive = true,
+    Converters = { new JsonStringEnumConverter() }
+};
+Relatorio? relatorio = JsonSerializer.Deserialize<Relatorio>(texto_json, opcoes);
 
+Console.WriteLine(relatorio?.Loja);
+Console.WriteLine(relatorio?.GeradoEm);
+Console.WriteLine(relatorio?.Pedidos);
 Console.ReadLine();
 
 

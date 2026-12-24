@@ -8,4 +8,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+	<None Update="pedidos.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
 </Project>
