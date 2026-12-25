@@ -4,10 +4,10 @@ Marque cada item trocando `[ ]` por `[x]` quando concluir.
 
 ## A. Carregar
 - [X] **A1.** Modele o JSON em classes ou `record`s (quantas classes são necessárias? quais campos podem ser `null`?).
-- [ ] **A2.** Leia o arquivo e desserialize. Se alguma propriedade vier vazia, investigue o motivo (pista: maiúsculas/minúsculas e `JsonSerializerOptions`).
-- [ ] **A3.** Faça o `status` virar um `enum` mesmo estando em minúsculas no JSON (pista: `JsonStringEnumConverter`; veja a seção 7 da `DOCUMENTACAO.md`).
-- [ ] **A4.** Confirme que o pedido sem o campo `cupom` carrega sem erro.
-- [ ] **A5.** Quebre o JSON de propósito (apague uma vírgula) e imprima uma mensagem de erro com linha e posição (pista: `JsonException`).
+- [X] **A2.** Leia o arquivo e desserialize. Se alguma propriedade vier vazia, investigue o motivo (pista: maiúsculas/minúsculas e `JsonSerializerOptions`).
+- [X] **A3.** Faça o `status` virar um `enum` mesmo estando em minúsculas no JSON (pista: `JsonStringEnumConverter`; veja a seção 7 da `DOCUMENTACAO.md`).
+- [X] **A4.** Confirme que o pedido sem o campo `cupom` carrega sem erro.
+- [X] **A5.** Quebre o JSON de propósito (apague uma vírgula) e imprima uma mensagem de erro com linha e posição (pista: `JsonException`).
 
 ## B. Consultar (LINQ)
 - [ ] **B1.** Liste só os pedidos entregues.
