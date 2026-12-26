@@ -1,3 +1,7 @@
 <Solution>
+  <Folder Name="/Itens de Solução/">
+    <File Path="exerciciosB.cs" />
+    <File Path="models.cs" />
+  </Folder>
   <Project Path="manipulando-json.csproj" />
 </Solution>

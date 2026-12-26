@@ -10,12 +10,12 @@ Marque cada item trocando `[ ]` por `[x]` quando concluir.
 - [X] **A5.** Quebre o JSON de propósito (apague uma vírgula) e imprima uma mensagem de erro com linha e posição (pista: `JsonException`).
 
 ## B. Consultar (LINQ)
-- [ ] **B1.** Liste só os pedidos entregues.
-- [ ] **B2.** Calcule o total de cada pedido. Decida onde o cálculo deve ficar: em um método ou em uma propriedade calculada da classe?
-- [ ] **B3.** Calcule o faturamento total ignorando os cancelados.
-- [ ] **B4.** Mostre quanto cada cliente gastou (pista: `GroupBy` por `Cliente.Id`).
-- [ ] **B5.** Descubra o item mais vendido por quantidade total (pista: `SelectMany` para "achatar" os itens de todos os pedidos).
-- [ ] **B6.** Faturamento por UF, em ordem decrescente.
+- [X] **B1.** Liste só os pedidos entregues.
+- [X] **B2.** Calcule o total de cada pedido. Decida onde o cálculo deve ficar: em um método ou em uma propriedade calculada da classe?
+- [X] **B3.** Calcule o faturamento total ignorando os cancelados.
+- [X] **B4.** Mostre quanto cada cliente gastou (pista: `GroupBy` por `Cliente.Id`).
+- [X] **B5.** Descubra o item mais vendido por quantidade total (pista: `SelectMany` para "achatar" os itens de todos os pedidos).
+- [X] **B6.** Faturamento por UF, em ordem decrescente.
 
 ## C. Gerar um novo JSON
 - [ ] **C1.** Crie um resumo por cliente com `nome`, `qtdPedidos` e `totalGasto`, e grave-o em um arquivo indentado (pista: tipos anônimos ou um novo `record`).
