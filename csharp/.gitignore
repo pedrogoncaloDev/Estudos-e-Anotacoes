@@ -16,3 +16,6 @@ publish/
 # NuGet / testes
 *.nupkg
 TestResults/
+
+# Claude Code (configurações locais e worktrees)
+.claude/
